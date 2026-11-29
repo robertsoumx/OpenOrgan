@@ -1,35 +1,6 @@
 {
-  "checkedAt": "2026-11-29T07:40:20.885Z",
+  "checkedAt": "2026-11-29T20:40:50.588Z",
   "events": [
-    {
-      "id": "curated-trinity-boston-2026-10-30",
-      "title": "Janet E. Hunt · Friday organ recital",
-      "performer": "Janet E. Hunt",
-      "organizationName": "Trinity Church Boston",
-      "type": "Organ recital",
-      "status": "active",
-      "startDateTime": "2026-10-30T16:15:00.000Z",
-      "timeZone": "America/New_York",
-      "registrationPolicy": "none",
-      "description": "Friday lunchtime organ recital with Janet E. Hunt.",
-      "admission": "Free · donation welcome",
-      "imageUrl": "https://trinitychurchboston.org/wp-content/uploads/2016/11/FATBanner-1024x252.jpg",
-      "imageAlt": "Trinity Church Boston organ recital series",
-      "imageCredit": "Trinity Church Boston",
-      "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
-      "sourceName": "Trinity Church Boston",
-      "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
-      "origin": "curated",
-      "location": {
-        "name": "Trinity Church Boston",
-        "formattedAddress": "206 Clarendon Street, Boston, MA 02116",
-        "city": "Boston",
-        "region": "MA",
-        "country": "US",
-        "googleMapsUri": "https://www.google.com/maps/search/?api=1&query=Trinity%20Church%20Boston%2C%20206%20Clarendon%20Street%2C%20Boston%2C%20MA%2002116"
-      }
-    },
     {
       "type": "Organ concert",
       "status": "active",
@@ -39,7 +10,7 @@
       "sourceId": "boston-ago",
       "sourceName": "Boston Chapter, American Guild of Organists",
       "sourceUrl": "https://www.bostonago.org/chapter-events-sep",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Old South Church",
       "imageUrl": "https://images.squarespace-cdn.com/content/v1/671baa66d8938c1eeb500578/2c6e3f07-734a-405d-b395-79b04528e1cb/512px-Old_South_Church_%28interior%29%2C_Boston%2C_Massachusetts.JPG",
       "imageCredit": "Boston Chapter, American Guild of Organists",
@@ -77,7 +48,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -106,7 +77,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -126,7 +97,7 @@
       "sourceId": "boston-ago",
       "sourceName": "Boston Chapter, American Guild of Organists",
       "sourceUrl": "https://www.bostonago.org/chapter-events-sep",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "St. Mary Star of the Sea Catholic Church",
       "imageUrl": "https://images.squarespace-cdn.com/content/v1/671baa66d8938c1eeb500578/dbd76ce9-3cac-48de-befd-b0418f127c15/Wellness+AGO_NACCM_Nov+14_final2.png",
       "imageCredit": "Boston Chapter, American Guild of Organists",
@@ -164,7 +135,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -193,7 +164,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -213,7 +184,7 @@
       "sourceId": "methuen",
       "sourceName": "Methuen Memorial Music Hall",
       "sourceUrl": "https://mmmh.org/events/merrymusichallsatmat",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Methuen Memorial Music Hall",
       "imageUrl": "https://mmmh.org/wp-content/uploads/2023/09/Holiday.jpg",
       "imageCredit": "Methuen Memorial Music Hall",
@@ -242,7 +213,7 @@
       "sourceId": "methuen",
       "sourceName": "Methuen Memorial Music Hall",
       "sourceUrl": "https://mmmh.org/events/merrymusichallsateve",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Methuen Memorial Music Hall",
       "imageUrl": "https://mmmh.org/wp-content/uploads/2023/09/Holiday.jpg",
       "imageCredit": "Methuen Memorial Music Hall",
@@ -271,7 +242,7 @@
       "sourceId": "methuen",
       "sourceName": "Methuen Memorial Music Hall",
       "sourceUrl": "https://mmmh.org/events/merrymusichallsunday",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Methuen Memorial Music Hall",
       "imageUrl": "https://mmmh.org/wp-content/uploads/2023/09/Holiday.jpg",
       "imageCredit": "Methuen Memorial Music Hall",
@@ -309,7 +280,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -338,7 +309,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -358,7 +329,7 @@
       "sourceId": "boston-ago",
       "sourceName": "Boston Chapter, American Guild of Organists",
       "sourceUrl": "https://www.bostonago.org/chapter-events-sep",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "The First Church of Christ, Scientist (Mother Church)",
       "imageUrl": "https://images.squarespace-cdn.com/content/v1/671baa66d8938c1eeb500578/f190a875-8335-4ca8-ba34-c994db8ada1d/Fireworks_-_20100724-_DSC9167_%284832590114%29.jpg",
       "imageCredit": "Boston Chapter, American Guild of Organists",
@@ -396,7 +367,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -425,7 +396,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -454,7 +425,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -483,7 +454,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -512,7 +483,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -541,7 +512,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -570,7 +541,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -599,7 +570,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -628,7 +599,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -657,7 +628,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -686,7 +657,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -706,7 +677,7 @@
       "sourceId": "methuen",
       "sourceName": "Methuen Memorial Music Hall",
       "sourceUrl": "https://mmmh.org/events/springuml/",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Methuen Memorial Music Hall",
       "imageUrl": "/event-cover.svg",
       "imageCredit": "Methuen Memorial Music Hall",
@@ -735,7 +706,7 @@
       "sourceId": "methuen",
       "sourceName": "Methuen Memorial Music Hall",
       "sourceUrl": "https://mmmh.org/events/spring-concert-umass-lowell-university-orchestra-and-choirs/",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "organizationName": "Methuen Memorial Music Hall",
       "imageUrl": "/event-cover.svg",
       "imageCredit": "Methuen Memorial Music Hall",
@@ -773,7 +744,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -802,7 +773,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -831,7 +802,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -860,7 +831,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -889,7 +860,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -918,7 +889,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -947,7 +918,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -976,7 +947,7 @@
       "sourceUrl": "https://trinitychurchboston.org/music/organ-recitals/",
       "sourceName": "Trinity Church Boston",
       "sourceId": "trinity-boston",
-      "sourceCheckedAt": "2026-11-29T07:40:20.885Z",
+      "sourceCheckedAt": "2026-11-29T20:40:50.588Z",
       "origin": "curated",
       "location": {
         "name": "Trinity Church Boston",
@@ -994,8 +965,8 @@
       "name": "Trinity Church Boston",
       "url": "https://trinitychurchboston.org/music/organ-recitals/",
       "ok": true,
-      "checkedAt": "2026-11-29T07:40:20.885Z",
-      "attemptedAt": "2026-11-29T07:40:20.885Z"
+      "checkedAt": "2026-11-29T20:40:50.588Z",
+      "attemptedAt": "2026-11-29T20:40:50.588Z"
     },
     {
       "sourceId": "harvard-memorial",
@@ -1003,7 +974,7 @@
       "url": "https://memorialchurch.harvard.edu/calendar",
       "ok": false,
       "checkedAt": null,
-      "attemptedAt": "2026-11-29T07:40:20.885Z",
+      "attemptedAt": "2026-11-29T20:40:50.588Z",
       "error": "HTTP 403"
     },
     {
@@ -1011,16 +982,16 @@
       "name": "Methuen Memorial Music Hall",
       "url": "https://mmmh.org/",
       "ok": true,
-      "checkedAt": "2026-11-29T07:40:20.885Z",
-      "attemptedAt": "2026-11-29T07:40:20.885Z"
+      "checkedAt": "2026-11-29T20:40:50.588Z",
+      "attemptedAt": "2026-11-29T20:40:50.588Z"
     },
     {
       "sourceId": "boston-ago",
       "name": "Boston Chapter, American Guild of Organists",
       "url": "https://www.bostonago.org/chapter-events-sep",
       "ok": true,
-      "checkedAt": "2026-11-29T07:40:20.885Z",
-      "attemptedAt": "2026-11-29T07:40:20.885Z"
+      "checkedAt": "2026-11-29T20:40:50.588Z",
+      "attemptedAt": "2026-11-29T20:40:50.588Z"
     }
   ]
 }
